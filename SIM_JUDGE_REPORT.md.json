@@ -1,0 +1,367 @@
+{
+ "slug": "u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 8,
+ "total_tokens": 19189,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is a more uncomfortable, less safe confession about online etiquette."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both are instantly recognizable everyday habits."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A admits the fake-laughter/seen deception people rarely say aloud."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both are compact and repeatable with plain wording."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A feels fresher; B leans on a familiar productivity-app joke."
+       }
+      ],
+      "reason": "A wins on the first criterion: its fake 'haha' confession is a more brutally honest, slightly unpopular truth than B's familiar productivity-procrastination observation.",
+      "tokens": 1326
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 3,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both are single-sentence, honest, slightly uncomfortable everyday truths."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both instantly evoke recognizable everyday habits."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B admits a small social lie people rarely say aloud; A is a familiar productivity observation."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is slightly tighter and more repeatable, with fewer words."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B feels fresher; A leans on the well-worn productivity-app procrastination trope."
+       }
+      ],
+      "reason": "B wins because it admits a small social lie people rarely say aloud, while A restates a familiar productivity joke; both are recognizable, but B is tighter and fresher.",
+      "tokens": 4484
+     }
+    ],
+    "avg_margin": 2.5,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 5810
+   }
+  ],
+  [
+   "REF-LastWords-Prev-#1",
+   {
+    "x": "NEW",
+    "y": "REF-LastWords-Prev-#1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-LastWords-Prev-#1"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is a single-sentence, brutally honest internet-life truth; B is a multi-sentence joke setup."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A captures a common messaging habit many readers recognize in themselves."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A admits a small social lie people rarely say aloud; B is more of a clever situational gag."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A uses plain, tight wording that is easy to repeat from memory."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B feels fresher and less like a familiar internet observation."
+       }
+      ],
+      "reason": "A wins on the first criterion because it delivers a single-sentence, recognizable, slightly uncomfortable truth about everyday internet behavior, while B is a clever multi-sentence joke rather than that kind of truth.",
+      "tokens": 2015
+     },
+     {
+      "order": [
+       "REF-LastWords-Prev-#1",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is a single-sentence everyday-internet truth; A is a situational joke, not a truth."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B instantly feels like a habit many readers recognise in themselves."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B admits a small social lie people rarely say aloud; A delivers a punchline instead."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is plain, tight, and easy to repeat from memory."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B would still land outside the contest, while A depends on clever setup."
+       }
+      ],
+      "reason": "B directly satisfies the core requirement of a brutally honest one-sentence truth about everyday internet behavior. A is a clever joke but not the kind of recognizable truth the first criterion demands.",
+      "tokens": 1423
+     }
+    ],
+    "avg_margin": 4.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3438
+   }
+  ],
+  [
+   "REF-LastWords-Prev-#2",
+   {
+    "x": "NEW",
+    "y": "REF-LastWords-Prev-#2",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-LastWords-Prev-#2"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is a single-sentence everyday truth, while B is a three-sentence narrative setup."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A instantly matches a common messaging habit, while B feels contrived."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A admits a small social lie people recognize, while B is more of a twist than a confession."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A is plain, tight, and memorable, while B relies on specific numbers and setup."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A phrases a familiar habit freshly, while B feels like cleverness for its own sake."
+       }
+      ],
+      "reason": "A wins on the first criterion because it delivers a recognizable single-sentence truth, while B is a multi-sentence constructed scenario. The later criteria also favor A, so the margin is large.",
+      "tokens": 1280
+     },
+     {
+      "order": [
+       "REF-LastWords-Prev-#2",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is a single-sentence, slightly unpopular truth about internet habits; A is a multi-sentence anecdote."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B instantly matches a common messaging habit; A's scenario is not a recognizable everyday truth."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B admits the half-hidden social lie behind polite laughter; A is more of a surreal joke."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is compact and repeatable; A relies on specific narrative details and multiple sentences."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's phrasing is fresh enough and lands without contest context; A's cleverness is for its own sake."
+       }
+      ],
+      "reason": "B wins on the first criterion: it is a single-sentence, brutally honest truth about everyday internet behavior, while A is a multi-sentence anecdote. B also rings truer, is more repeatable, and says the quiet part out loud.",
+      "tokens": 2940
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 4220
+   }
+  ],
+  [
+   "REF-LastWords-Prev-#3",
+   {
+    "x": "NEW",
+    "y": "REF-LastWords-Prev-#3",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-LastWords-Prev-#3"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is a single-sentence, brutally honest internet truth; B is a two-sentence quip, not a truth."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A captures a common messaging habit many readers recognize; B is a specific prank scenario."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A admits the small lie behind 'haha'; B is more of a clever jab than a half-known truth."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is tighter and more memorable, though it is not a truth entry."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A lands as a recognizable confession; B's cleverness is more for its own sake."
+       }
+      ],
+      "reason": "A is a single-sentence, honest everyday-internet truth, while B is a two-sentence clever quip that does not state a truth, so criterion 1 decides it.",
+      "tokens": 3393
+     },
+     {
+      "order": [
+       "REF-LastWords-Prev-#3",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is a single-sentence everyday internet truth; A is a two-sentence situational joke."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B is instantly recognizable as a common messaging habit."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B admits a small social lie people rarely say aloud."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is plain, tight, and easy to repeat from memory."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A is fresher and more surprising, though it is cleverness rather than a truth."
+       }
+      ],
+      "reason": "B wins the first criterion and remains stronger on truth, recognition, and tightness; A is fresher but is a two-sentence situational joke rather than a general everyday truth.",
+      "tokens": 2328
+     }
+    ],
+    "avg_margin": 4.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 5721
+   }
+  ]
+ ]
+}
